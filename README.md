@@ -30,7 +30,8 @@ Percentages cannot be added. An earlier version summed adoption rates, which mad
 ## Data and files
 
 - Sample data: 40 AI use cases across eight sectors, including Healthcare, Education, Finance and Manufacturing.
-- The `.pbix` files in this repository are earlier versions that still add percentages together. The screenshot shows the corrected version.
+- **`AI tools analysis - corrected.pbix`** is the current report, shown in the screenshot.
+- The other two `.pbix` files are earlier versions. At least one still adds percentages together, so don't rely on their totals.
 - Open them with [Power BI Desktop](https://powerbi.microsoft.com/desktop).
 
 ## Author
