@@ -1,4 +1,4 @@
-# Power BI Dashboard Portfolio
+# AI adoption dashboard (Power BI)
 
 An interactive Power BI dashboard built to demonstrate data analytics and visualisation skills for graduate-level data analyst roles.
 
