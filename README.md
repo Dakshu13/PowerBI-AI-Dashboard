@@ -1,85 +1,38 @@
 # AI adoption dashboard (Power BI)
 
+![AI adoption dashboard built on sample data](dashboard.png)
+
+*All figures come from a small sample dataset. They are not real market figures.*
+
 ## Why I built it
 
-To practise turning business questions about AI adoption into Power BI visuals.
+"Are we behind on AI, and where should the money go?" is a question many organisations face. Answering it means comparing things that usually sit in separate places: how widely AI is used, how much is invested, and what productivity gain comes back.
 
+I built this to practise turning that question into one page a manager could read.
 
-An interactive Power BI dashboard built to demonstrate data analytics and visualisation skills for graduate-level data analyst roles.
+## Why sample data is enough here
 
----
+This project cannot say which country or industry is really ahead. What it shows is the method: choosing the questions, picking a visual for each and combining the numbers correctly. With real data, the figures would need a trusted source and weighting by organisation size.
 
-## 📊 Usage of AI Tools and Its Impact
+## Questions the page answers
 
-### Overview
-A strategic analysis dashboard exploring AI adoption, investment, productivity gains and job impact across 8 major industries and 7 countries globally.
+| Question | Answer in the sample data |
+|---|---|
+| Which countries have the highest average adoption? | China and Japan; the USA is fourth |
+| Which AI tool receives the most investment? | Tesla AI |
+| What is the average productivity gain? | 56% |
+| How does adoption vary by field and region? | See the table, filtered by field |
 
-### Business Questions Answered
-- Which industry has the highest AI adoption rate?
-- Which region is investing most in AI?
-- What is the total global AI investment in USD millions?
-- Which AI tools are receiving the most funding?
-- How does productivity gain vary across industries?
-- Which countries are leading in AI adoption?
-- How does adoption rate vary by field and region?
+## What I learned
 
-### Key Insights (from sample data, not real market figures)
-- North America leads global AI investment at 47%
-- Manufacturing has the highest AI adoption rate
-- Tesla AI and Siemens AI are the top funded AI tools
-- Agriculture has the highest number of jobs impacted by AI
-- USA dominates country-level AI adoption at 36%
+Percentages cannot be added. An earlier version summed adoption rates, which made the USA appear to dominate. Switching to averages changed the ranking. These are simple averages; real data would need weighted ones.
 
-### Visuals Built
-**Page 1 — Overview**
-- Pie chart — AI investment by region
-- Bar chart — AI adoption rate by field
-- Bar chart — AI productivity gain by field
-- Bar chart — Jobs impacted by field
-- KPI card — Total global AI investment
-- Quarter slicer
+## Data and files
 
-**Page 2 — Deep Dive Analysis**
-- Bar chart — Top 5 AI tools by investment
-- Pie chart — AI adoption rate by country
-- Line chart — AI investment trend by quarter
-- KPI card — Average productivity gain
-- Matrix table — Field vs Region adoption rate
-- Field slicer
+- Sample data: 40 AI use cases across eight sectors, including Healthcare, Education, Finance and Manufacturing.
+- The `.pbix` files in this repository are earlier versions that still add percentages together. The screenshot shows the corrected version.
+- Open them with [Power BI Desktop](https://powerbi.microsoft.com/desktop).
 
-### Dataset
-Sample dataset covering 40 AI use cases across Healthcare, Education, Finance, Manufacturing, Retail, Agriculture, Transport and Legal sectors. Data includes adoption rates, productivity gains, investment figures and jobs impacted across North America, Europe, Asia and South America.
+## Author
 
----
-
-## 🛠️ Skills Demonstrated
-- Data loading and transformation in Power BI
-- Building and formatting multiple visual types
-- Multi-page dashboard design
-- Slicer and filter implementation
-- KPI card creation
-- Matrix table building
-- Responding to business requirements
-- Data storytelling
-
----
-
-## 📁 Files in This Repository
-| File | Description |
-|------|-------------|
-| `Usage of ai and its impact.pbix` | Main dashboard |
-| `Analysis of AI tools in each field by country.pbix` | Field and country analysis |
-
----
-
-## 🚀 How to Open
-1. Install [Power BI Desktop](https://powerbi.microsoft.com/desktop) (free)
-2. Download this repository
-3. Open either `.pbix` file
-
----
-
-## 👤 Author
-**Dakshina Moorthy Ramesh**
-Aspiring Data Analyst | Power BI | Data Visualisation
-📧 Connect with me on [LinkedIn](#)
+**Dakshina Moorthy Ramesh** | [LinkedIn](https://www.linkedin.com/in/dakshina-moorthy-ramesh-22651221a/)
