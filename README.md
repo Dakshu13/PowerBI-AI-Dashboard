@@ -18,7 +18,7 @@ A strategic analysis dashboard exploring AI adoption, investment, productivity g
 - Which countries are leading in AI adoption?
 - How does adoption rate vary by field and region?
 
-### Key Insights
+### Key Insights (from sample data, not real market figures)
 - North America leads global AI investment at 47%
 - Manufacturing has the highest AI adoption rate
 - Tesla AI and Siemens AI are the top funded AI tools
@@ -62,17 +62,15 @@ Sample dataset covering 40 AI use cases across Healthcare, Education, Finance, M
 ## 📁 Files in This Repository
 | File | Description |
 |------|-------------|
-| `AI_Usage_Dashboard.pbix` | Power BI dashboard file |
-| `ai_usage_dashboard.csv` | Sample dataset |
-| `README.md` | Project documentation |
+| `Usage of ai and its impact.pbix` | Main dashboard |
+| `Analysis of AI tools in each field by country.pbix` | Field and country analysis |
 
 ---
 
 ## 🚀 How to Open
-1. Download and install [Power BI Desktop](https://powerbi.microsoft.com/desktop) (free)
-2. Clone or download this repository
-3. Open `AI_Usage_Dashboard.pbix` in Power BI Desktop
-4. The data is already connected — no setup needed
+1. Install [Power BI Desktop](https://powerbi.microsoft.com/desktop) (free)
+2. Download this repository
+3. Open either `.pbix` file
 
 ---
 
