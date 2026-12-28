@@ -1,5 +1,10 @@
 # AI adoption dashboard (Power BI)
 
+## Why I built it
+
+To practise turning business questions about AI adoption into Power BI visuals.
+
+
 An interactive Power BI dashboard built to demonstrate data analytics and visualisation skills for graduate-level data analyst roles.
 
 ---
